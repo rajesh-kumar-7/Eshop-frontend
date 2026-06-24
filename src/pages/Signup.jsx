@@ -15,7 +15,7 @@ const Signup = () => {
 
     }
     catch(err){
-      setmsg(err.response.data.message);
+      setmsg(err.response.data.message)||"error"
 
     }
 
